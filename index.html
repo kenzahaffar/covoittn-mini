@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CovoitTN Mini</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#E11B22">
+</head>
+<body>
+    <header>
+        <h1>CovoitTN Mini 🇹🇳</h1>
+    </header>
+
+    <main>
+        <section>
+            <h2>Proposer un trajet</h2>
+            <form id="formTrajet">
+                <input type="text" id="depart" placeholder="Ville de départ" required>
+                <input type="text" id="destination" placeholder="Ville d'arrivée" required>
+                <input type="date" id="date" required>
+                <input type="number" id="places" placeholder="Nombre de places" min="1" required>
+                <input type="number" id="prix" placeholder="Prix (DT)" min="0" required>
+                <button type="submit">Ajouter le trajet</button>
+            </form>
+        </section>
+        <section>
+            <h2>Trajets disponibles</h2>
+            <div id="listeTrajets"></div>
+        </section>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>
